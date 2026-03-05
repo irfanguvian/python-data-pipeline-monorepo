@@ -1,0 +1,19 @@
+{
+  "name": "Python & PostgreSQL Dev Container",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspaces/python-self-project",
+  
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance"
+      ]
+    }
+  },
+  
+  "remoteUser": "vscode",
+  
+  "postCreateCommand": "python3 -m venv .venv && .venv/bin/pip install --upgrade pip"
+}
